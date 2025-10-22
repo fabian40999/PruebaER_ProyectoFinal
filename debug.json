@@ -1,0 +1,10 @@
+{
+    "usuario": {
+        "nombre_usuario": "Alberto Moreno",
+        "correo": "Albert900@gmail.com",
+        "carrera_universitaria": "Dise\u00f1o Gr\u00e1fico"
+    },
+    "platillo": "mac_and_cheese",
+    "valoracion": "3",
+    "comentario": "Est\u00e1 pasable pero no es la gran cosa"
+}
